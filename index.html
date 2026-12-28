@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="千字文全文背誦與填空練習">
+  <title>千字文｜全文背誦</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="eyebrow">古典蒙學 · 全文記誦</p>
+      <h1>千字文</h1>
+      <p class="subtitle">一千字 · 二百五十句 · 四字一句</p>
+    </header>
+    <section class="panel" aria-label="背誦練習">
+      <div class="topline"><span id="section">第 1 組 · 第 1 句</span><span id="counter">1 / 250</span></div>
+      <div class="track"><div id="progress"></div></div>
+      <label class="mode-label" for="mode">練習方式</label>
+      <select id="mode">
+        <option value="phrase">整句填空（四字）</option>
+        <option value="characters">提示式填字（隔字提示）</option>
+      </select>
+      <p id="prompt">請補出這一句：</p>
+      <div id="cloze" class="cloze">＿＿＿＿</div>
+      <input id="input" type="text" autocomplete="off" placeholder="輸入四個繁體字…" aria-label="輸入答案">
+      <div class="actions">
+        <button id="check" class="primary">核對答案</button>
+        <button id="show" class="secondary">顯示答案</button>
+      </div>
+      <div id="answer" class="answer" aria-live="polite"></div>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+      <div class="nav">
+        <button id="prev" class="secondary">上一句</button>
+        <button id="random" class="secondary">隨機抽句</button>
+        <button id="next" class="primary">下一句 →</button>
+      </div>
+      <p id="stats" class="stats">尚未作答</p>
+    </section>
+    <section class="fulltext">
+      <button id="all" class="text-toggle">顯示全文</button>
+      <div id="allText" class="all-text"></div>
+    </section>
+    <footer>文字採通行傳統字形版本；不同版本在少數字形上可能略有差異。</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
